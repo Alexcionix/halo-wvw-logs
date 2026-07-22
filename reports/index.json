@@ -4,6 +4,29 @@
   "glassmorphic": false,
   "entries": [
     {
+      "id": "20260710-232508-csga",
+      "title": "Mainesnowx",
+      "commanders": [
+        "Mainesnowx"
+      ],
+      "dateStart": "2026-07-11T03:25:08.000Z",
+      "dateEnd": "2026-07-11T04:07:21.000Z",
+      "dateLabel": "7/10/2026, 11:25:08 PM - 7/11/2026, 12:07:21 AM",
+      "url": "https://Alexcionix.github.io/halo-wvw-logs/?report=20260710-232508-csga",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 27,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 12,
+        "avgEnemySize": 54
+      }
+    },
+    {
       "id": "20260712-202935-81i4",
       "title": "Alleria Highmore",
       "commanders": [
