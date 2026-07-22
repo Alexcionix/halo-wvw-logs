@@ -4,6 +4,34 @@
   "glassmorphic": false,
   "entries": [
     {
+      "id": "20260712-202935-orj3",
+      "title": "Alleria Highmore",
+      "commanders": [
+        "Alleria Highmore"
+      ],
+      "dateStart": "2026-07-13T00:29:35.000Z",
+      "dateEnd": "2026-07-13T01:03:58.000Z",
+      "dateLabel": "7/12/2026, 8:29:35 PM - 7/12/2026, 9:03:58 PM",
+      "url": "https://Alexcionix.github.io/halo-wvw-logs/?report=20260712-202935-orj3",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 26,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 5,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 25
+      }
+    },
+    {
       "id": "20260710-232508-csga",
       "title": "Mainesnowx",
       "commanders": [
